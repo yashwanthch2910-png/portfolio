@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yashwanth CH — SAP ABAP | Computer Science Engineer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo">YC<span>.</span></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#home"       class="nav-link active">Home</a>
+        <a href="#services"   class="nav-link">Services</a>
+        <a href="#about"      class="nav-link">About</a>
+        <a href="#skills"     class="nav-link">Skills</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#projects"   class="nav-link">Projects</a>
+        <a href="#education"  class="nav-link">Education</a>
+        <a href="#contact"    class="nav-link">Contact</a>
+      </nav>
+      <a href="#contact" class="btn btn-primary nav-cta">Hire Me</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Nav -->
+  <div class="mobile-drawer" id="mobileDrawer">
+    <button class="drawer-close" id="drawerClose"><i class="fas fa-times"></i></button>
+    <a href="#home" class="nav-logo" style="margin-bottom:32px;display:block">YC<span>.</span></a>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+  <div class="drawer-overlay" id="drawerOverlay"></div>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <p class="hero-pre">Welcome to my world</p>
+      <h1 class="hero-heading">
+        Hi, I'm <em>Yashwanth CH</em><br/>
+        a <span id="typedText"></span><span class="cursor">|</span>
+      </h1>
+      <p class="hero-bio">
+        Computer Science graduate transitioning into SAP ABAP. Completed ABAP fundamentals
+        and currently learning Data Dictionary and Open SQL. Looking for an SAP ABAP Fresher opportunity
+        to apply my skills and grow in the enterprise ecosystem.
+      </p>
+      <div class="hero-socials-row">
+        <div class="hero-social-group">
+          <p class="group-label">Find me on</p>
+          <div class="social-icons">
+            <a href="mailto:yashwanthch2910@gmail.com" aria-label="Email" title="Email">
+              <i class="fas fa-envelope"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/yashwanth-ch-ba29212a4" target="_blank" aria-label="LinkedIn" title="LinkedIn">
+              <i class="fab fa-linkedin-in"></i>
+            </a>
+            <a href="https://github.com/yashwanthch2910-png" target="_blank" aria-label="GitHub" title="GitHub">
+              <i class="fab fa-github"></i>
+            </a>
+            <a href="tel:8088995482" aria-label="Phone" title="Call">
+              <i class="fas fa-phone"></i>
+            </a>
+          </div>
+        </div>
+        <div class="hero-social-group">
+          <p class="group-label">Top skills</p>
+          <div class="social-icons skill-icons">
+            <a href="#skills" aria-label="SAP ABAP" title="SAP ABAP"><i class="fas fa-server"></i></a>
+            <a href="#skills" aria-label="Python" title="Python"><i class="fab fa-python"></i></a>
+            <a href="#skills" aria-label="Web Dev" title="Web Development"><i class="fas fa-code"></i></a>
+            <a href="#skills" aria-label="AI" title="Generative AI"><i class="fas fa-brain"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="#contact" class="btn btn-outline">
+          <i class="fas fa-paper-plane"></i> Contact Me
+        </a>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <div class="hero-photo-bg"></div>
+      <div class="hero-photo-frame">
+        <!-- Photo: save your photo as photo.jpg in this folder -->
+        <img src="photo.jpg.png" alt="Yashwanth CH" class="hero-img"
+             onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
+        <div class="photo-placeholder" style="display:none">
+          <i class="fas fa-user"></i>
+        </div>
+      </div>
+      <div class="hero-badge badge-exp">
+        <strong>8.5</strong><span>CGPA</span>
+      </div>
+      <div class="hero-badge badge-proj">
+        <strong>4</strong><span>Certifications</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== STATS STRIP ===== -->
+  <div class="stats-strip">
+    <div class="stat-item">
+      <strong>8.50</strong><span>CGPA — B.E. CS</span>
+    </div>
+    <div class="stat-div"></div>
+    <div class="stat-item">
+      <strong>4</strong><span>Certifications</span>
+    </div>
+    <div class="stat-div"></div>
+    <div class="stat-item">
+      <strong>SAP</strong><span>ABAP Fresher</span>
+    </div>
+    <div class="stat-div"></div>
+    <div class="stat-item">
+      <strong>GenAI</strong><span>Intern — Rooman Tech</span>
+    </div>
+  </div>
+
+  <!-- ===== SERVICES ===== -->
+  <section class="section services" id="services">
+    <div class="section-inner">
+      <p class="sec-pre">WHAT I OFFER</p>
+      <h2 class="sec-title">What I Do</h2>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="svc-icon"><i class="fas fa-server"></i></div>
+          <h3>SAP ABAP Development</h3>
+          <p>Writing ABAP programs covering Reports, Function Modules, Includes, and Modularization Techniques within the SAP ecosystem.</p>
+        </div>
+        <div class="service-card">
+          <div class="svc-icon"><i class="fas fa-cubes"></i></div>
+          <h3>RICEFW Development</h3>
+          <p>Building Reports, Interfaces, Conversions, Enhancements, Forms, and Workflows — the core framework of SAP ABAP project delivery.</p>
+        </div>
+        <div class="service-card">
+          <div class="svc-icon"><i class="fas fa-object-group"></i></div>
+          <h3>Object-Oriented ABAP</h3>
+          <p>Learning and applying OO-ABAP concepts — classes, interfaces, and encapsulation — to write clean, reusable enterprise solutions.</p>
+        </div>
+        <div class="service-card">
+          <div class="svc-icon"><i class="fas fa-database"></i></div>
+          <h3>Data Dictionary &amp; Open SQL</h3>
+          <p>Designing DDIC objects — Domains, Data Elements, Tables, Views, Search Helps, Lock Objects — and writing optimised Open SQL queries.</p>
+        </div>
+        <div class="service-card">
+          <div class="svc-icon"><i class="fas fa-code"></i></div>
+          <h3>Python Web Development</h3>
+          <p>Building web applications using Python and Flask, developing REST APIs, and integrating backend modules with frontend interfaces.</p>
+        </div>
+        <div class="service-card">
+          <div class="svc-icon"><i class="fas fa-brain"></i></div>
+          <h3>Generative AI Integration</h3>
+          <p>Integrating GenAI APIs and LLMs into web applications to deliver AI-driven features, prompt engineering, and intelligent workflows.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="section about" id="about">
+    <div class="section-inner about-grid">
+      <div class="about-img-wrap">
+        <div class="about-img-box">
+          <img src="photo.jpg.png" alt="Yashwanth CH" class="about-img"
+               onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
+          <div class="about-img-placeholder" style="display:none"><i class="fas fa-user"></i></div>
+        </div>
+        <div class="about-exp-badge">
+          <strong>8.50</strong>
+          <span>CGPA / 10</span>
+        </div>
+      </div>
+      <div class="about-text">
+        <p class="sec-pre">ABOUT ME</p>
+        <h2 class="sec-title">Passionate about SAP,<br/><em>driven by craft.</em></h2>
+        <p>I'm <strong>Yashwanth CH</strong>, a Computer Science Engineering Graduate (CGPA: 8.50/10) from Gopalan College of Engineering &amp; Management, Bangalore. I am actively transitioning into SAP ABAP development, having completed ABAP fundamentals and currently mastering Data Dictionary and Open SQL.</p>
+        <p>I completed a 4-month internship at <strong>Rooman Technologies</strong> as a Web Development with Gen AI Intern, where I worked on Python-based projects, integrated Generative AI APIs, developed Flask REST APIs, and collaborated in an Agile environment.</p>
+        <p>I am seeking an <strong>SAP ABAP Fresher opportunity</strong> where I can apply my technical skills, gain hands-on project experience, and grow into a skilled SAP professional.</p>
+        <div class="about-info-grid">
+          <div class="info-item"><span>Name</span><strong>Yashwanth CH</strong></div>
+          <div class="info-item"><span>Location</span><strong>Greater Bengaluru Area</strong></div>
+          <div class="info-item"><span>Email</span><strong>yashwanthch2910@gmail.com</strong></div>
+          <div class="info-item"><span>Phone</span><strong>+91 8088995482</strong></div>
+          <div class="info-item"><span>Degree</span><strong>B.E. CS — CGPA 8.50/10</strong></div>
+          <div class="info-item"><span>Availability</span><strong class="available">Open to SAP ABAP Roles</strong></div>
+        </div>
+        <div class="about-actions">
+          <a href="#contact" class="btn btn-primary">Hire Me</a>
+          <a href="https://www.linkedin.com/in/yashwanth-ch-ba29212a4" target="_blank" class="btn btn-outline">
+            <i class="fab fa-linkedin-in"></i> LinkedIn
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section class="section skills" id="skills">
+    <div class="section-inner">
+      <p class="sec-pre">MY EXPERTISE</p>
+      <h2 class="sec-title">Skills &amp; Technologies</h2>
+      <div class="skills-layout">
+        <div class="skills-bars">
+          <div class="skill-row">
+            <div class="skill-label"><span>ABAP Fundamentals &amp; Programming</span><span>82%</span></div>
+            <div class="skill-track"><div class="skill-fill" style="width:82%"></div></div>
+          </div>
+          <div class="skill-row">
+            <div class="skill-label"><span>SAP Data Dictionary (DDIC)</span><span>80%</span></div>
+            <div class="skill-track"><div class="skill-fill" style="width:80%"></div></div>
+          </div>
+          <div class="skill-row">
+            <div class="skill-label"><span>Open SQL &amp; Internal Tables</span><span>80%</span></div>
+            <div class="skill-track"><div class="skill-fill" style="width:80%"></div></div>
+          </div>
+          <div class="skill-row">
+            <div class="skill-label"><span>Python / Flask / REST APIs</span><span>78%</span></div>
+            <div class="skill-track"><div class="skill-fill" style="width:78%"></div></div>
+          </div>
+          <div class="skill-row">
+            <div class="skill-label"><span>Generative AI / LLM Integration</span><span>75%</span></div>
+            <div class="skill-track"><div class="skill-fill" style="width:75%"></div></div>
+          </div>
+          <div class="skill-row">
+            <div class="skill-label"><span>MySQL / Git / GitHub</span><span>78%</span></div>
+            <div class="skill-track"><div class="skill-fill" style="width:78%"></div></div>
+          </div>
+        </div>
+        <div class="skills-tags-wrap">
+          <h3>SAP ABAP Skills</h3>
+          <div class="skill-tags">
+            <span>ABAP Fundamentals</span><span>Modularization</span><span>Includes</span>
+            <span>Function Modules</span><span>RICEFW</span><span>Report Programming</span>
+            <span>Debugging</span><span>Internal Tables</span><span>Work Areas</span>
+            <span>Lock Objects</span><span>OO-ABAP</span><span>Smart Forms</span>
+            <span>Adobe Forms</span><span>Performance Opt.</span><span>Code Docs</span>
+          </div>
+          <h3 style="margin-top:20px">Technical Skills</h3>
+          <div class="skill-tags">
+            <span>Python</span><span>ABAP</span><span>MySQL</span>
+            <span>Flask</span><span>REST APIs</span><span>Buffers</span>
+            <span>Git</span><span>GitHub</span><span>VS Code</span>
+            <span>LLM Integration</span><span>Prompt Engineering</span><span>AI Workflows</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EXPERIENCE ===== -->
+  <section class="section experience" id="experience">
+    <div class="section-inner">
+      <p class="sec-pre">MY JOURNEY</p>
+      <h2 class="sec-title">Work Experience</h2>
+      <div class="exp-grid">
+        <div class="exp-card exp-featured">
+          <div class="exp-header">
+            <div>
+              <span class="exp-date">February 2026 — June 2026</span>
+              <h3>Web Development with Gen AI Intern</h3>
+              <p class="exp-co"><i class="fas fa-building"></i> Rooman Technologies Pvt. Ltd &mdash; Bengaluru</p>
+            </div>
+            <span class="exp-badge">Internship · 4 months</span>
+          </div>
+          <p class="exp-desc">
+            Worked on Python-based web development projects integrating Generative AI APIs. Developed
+            backend modules using Flask and REST APIs. Collaborated in an Agile-based development environment
+            and gained hands-on full-stack development experience.
+          </p>
+          <div class="exp-highlights">
+            <div class="exp-highlight"><i class="fas fa-check-circle"></i> Worked on Python-based web development projects</div>
+            <div class="exp-highlight"><i class="fas fa-check-circle"></i> Integrated Generative AI APIs into web applications</div>
+            <div class="exp-highlight"><i class="fas fa-check-circle"></i> Developed backend modules using Flask and REST APIs</div>
+            <div class="exp-highlight"><i class="fas fa-check-circle"></i> Collaborated in an Agile-based development environment</div>
+          </div>
+          <div class="exp-tags">
+            <span>Python</span><span>Flask</span><span>REST APIs</span><span>Generative AI</span><span>Agile</span>
+          </div>
+        </div>
+
+        <div class="exp-card">
+          <div class="exp-header">
+            <div>
+              <span class="exp-date">Currently Learning</span>
+              <h3>SAP ABAP Self-Learning</h3>
+              <p class="exp-co"><i class="fas fa-laptop-code"></i> Independent Study</p>
+            </div>
+            <span class="exp-badge learning">In Progress</span>
+          </div>
+          <p class="exp-desc">
+            Completed ABAP fundamentals and currently mastering Data Dictionary and Open SQL.
+            Following a structured learning path covering the full RICEFW framework, Modularization
+            Techniques (Includes, Forms, Function Modules), Debugging &amp; Error Analysis,
+            Internal Tables &amp; Work Areas, OO-ABAP, Smart Forms, Adobe Forms, and Performance Optimization.
+          </p>
+          <div class="exp-tags">
+            <span>ABAP Fundamentals</span><span>DDIC</span><span>Open SQL</span><span>RICEFW</span><span>OO-ABAP</span><span>Debugging</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section class="section projects" id="projects">
+    <div class="section-inner">
+      <p class="sec-pre">MY WORK</p>
+      <h2 class="sec-title">Featured Projects</h2>
+      <div class="projects-grid">
+
+        <div class="proj-card proj-featured">
+          <div class="proj-img">
+            <div class="proj-placeholder sap-bg"><i class="fas fa-users-cog"></i></div>
+            <div class="proj-overlay">
+              <a href="https://github.com/yashwanthch2910-png" target="_blank" class="proj-btn">
+                <i class="fab fa-github"></i> GitHub
+              </a>
+            </div>
+            <span class="proj-label">SAP ABAP</span>
+          </div>
+          <div class="proj-body">
+            <span class="proj-cat">SAP ABAP Development</span>
+            <h3>Employee Details Management System</h3>
+            <p>Developed a complete Employee Details Management System using SAP ABAP. Designed full SAP Data Dictionary objects including Domains, Data Elements, Tables, Views, and Search Helps. Implemented CRUD operations with data validation using Open SQL.</p>
+            <div class="proj-tech">
+              <span>SAP ABAP</span><span>DDIC</span><span>Open SQL</span><span>Domains</span><span>Views</span><span>Search Helps</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="proj-card">
+          <div class="proj-img small">
+            <div class="proj-placeholder ai-bg"><i class="fas fa-robot"></i></div>
+            <div class="proj-overlay">
+              <a href="https://github.com/yashwanthch2910-png" target="_blank" class="proj-btn">
+                <i class="fab fa-github"></i> GitHub
+              </a>
+            </div>
+          </div>
+          <div class="proj-body">
+            <span class="proj-cat">AI / Python</span>
+            <h3>AI Prompt Optimization System</h3>
+            <p>Developed a multi-modal AI assistant supporting voice, text, and document workflows. Optimized backend processing using asynchronous request handling for improved performance.</p>
+            <div class="proj-tech"><span>Python</span><span>Flask</span><span>OpenAI API</span><span>Async</span></div>
+          </div>
+        </div>
+
+        <div class="proj-card">
+          <div class="proj-img small">
+            <div class="proj-placeholder web-bg"><i class="fas fa-globe"></i></div>
+            <div class="proj-overlay">
+              <a href="https://github.com/yashwanthch2910-png" target="_blank" class="proj-btn">
+                <i class="fab fa-github"></i> GitHub
+              </a>
+            </div>
+          </div>
+          <div class="proj-body">
+            <span class="proj-cat">Full-Stack Web · Internship</span>
+            <h3>GenAI-Powered Web Application</h3>
+            <p>Built during Rooman Technologies internship — a Python Flask web app with Generative AI API integration, delivering AI-driven features and enhanced user experience.</p>
+            <div class="proj-tech"><span>Python</span><span>Flask</span><span>GenAI API</span><span>REST API</span></div>
+          </div>
+        </div>
+
+        <div class="proj-card">
+          <div class="proj-img small">
+            <div class="proj-placeholder prompt-bg"><i class="fas fa-database"></i></div>
+            <div class="proj-overlay">
+              <a href="https://github.com/yashwanthch2910-png" target="_blank" class="proj-btn">
+                <i class="fab fa-github"></i> GitHub
+              </a>
+            </div>
+          </div>
+          <div class="proj-body">
+            <span class="proj-cat">SAP ABAP · Learning</span>
+            <h3>ABAP RICEFW Practice Programs</h3>
+            <p>Collection of ABAP programs — Reports, Modularization using Includes &amp; Function Modules, Internal Tables, Debugging exercises, and performance optimization practice.</p>
+            <div class="proj-tech"><span>ABAP</span><span>Reports</span><span>Func. Modules</span><span>Debugging</span></div>
+          </div>
+        </div>
+
+      </div>
+      <p class="projects-note">
+        <i class="fab fa-github"></i> More projects on
+        <a href="https://github.com/yashwanthch2910-png" target="_blank">github.com/yashwanthch2910-png</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- ===== EDUCATION ===== -->
+  <section class="section education" id="education">
+    <div class="section-inner">
+      <p class="sec-pre">BACKGROUND</p>
+      <h2 class="sec-title">Education &amp; Certifications</h2>
+      <div class="edu-timeline">
+
+        <div class="edu-card">
+          <div class="edu-icon"><i class="fas fa-graduation-cap"></i></div>
+          <div class="edu-content">
+            <span class="edu-year">2022 — 2026</span>
+            <h3>Bachelor of Engineering — Computer Science &amp; Engineering</h3>
+            <p class="edu-inst">Gopalan College of Engineering &amp; Management, Bangalore</p>
+            <p class="edu-desc"><strong style="color:var(--accent)">CGPA: 8.50 / 10</strong> &nbsp;·&nbsp; Focus on software development, algorithms, database systems, and enterprise application development.</p>
+          </div>
+        </div>
+
+        <div class="edu-card">
+          <div class="edu-icon school"><i class="fas fa-school"></i></div>
+          <div class="edu-content">
+            <span class="edu-year">2020 — 2022</span>
+            <h3>12th — PCMB (Physics, Chemistry, Mathematics, Biology)</h3>
+            <p class="edu-inst">Sri Vidyaniketan PU College, Gangavathi</p>
+            <p class="edu-desc"><strong style="color:var(--accent)">83.33%</strong> &nbsp;·&nbsp; Strong foundation in analytical thinking and scientific problem solving.</p>
+          </div>
+        </div>
+
+        <div class="edu-card">
+          <div class="edu-icon school"><i class="fas fa-book-open"></i></div>
+          <div class="edu-content">
+            <span class="edu-year">2010 — 2020</span>
+            <h3>10th — SSLC</h3>
+            <p class="edu-inst">Little Hearts Higher Primary School, Gangavathi, Karnataka</p>
+            <p class="edu-desc"><strong style="color:var(--accent)">92%</strong> &nbsp;·&nbsp; 10 years of foundational education building core academic and analytical skills.</p>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="certs-section">
+        <p class="sec-pre" style="margin-top:60px">CERTIFICATIONS</p>
+        <h2 class="sec-title" style="margin-bottom:32px">Professional Certifications</h2>
+        <div class="certs-grid">
+          <div class="cert-card">
+            <div class="cert-icon"><i class="fas fa-award"></i></div>
+            <div>
+              <h4>Generative AI</h4>
+              <p class="cert-issuer"><i class="fas fa-building"></i> Infosys Springboard</p>
+              <p>Hands-on certification in applying Generative AI tools and concepts to real-world software development workflows.</p>
+            </div>
+          </div>
+          <div class="cert-card">
+            <div class="cert-icon"><i class="fas fa-award"></i></div>
+            <div>
+              <h4>Full Stack Development Using Python</h4>
+              <p class="cert-issuer"><i class="fas fa-building"></i> Gopalan Skill Academy</p>
+              <p>Comprehensive full-stack training covering Python backend, databases, REST APIs, and frontend integration.</p>
+            </div>
+          </div>
+          <div class="cert-card">
+            <div class="cert-icon"><i class="fas fa-award"></i></div>
+            <div>
+              <h4>Advanced Prompt Engineering</h4>
+              <p class="cert-issuer"><i class="fas fa-building"></i> UpGrad</p>
+              <p>Mastered advanced prompt design techniques for building effective AI workflows, automation, and productivity tools.</p>
+            </div>
+          </div>
+          <div class="cert-card">
+            <div class="cert-icon"><i class="fas fa-award"></i></div>
+            <div>
+              <h4>Web Development with Gen AI</h4>
+              <p class="cert-issuer"><i class="fas fa-building"></i> Rooman Technologies</p>
+              <p>Integrated GenAI techniques into modern web development workflows during 4-month industry internship.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="section contact" id="contact">
+    <div class="section-inner">
+      <p class="sec-pre">GET IN TOUCH</p>
+      <h2 class="sec-title">Let's Work Together</h2>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <p>Currently seeking entry-level opportunities as an SAP ABAP Developer, where I can apply my technical skills, gain hands-on project experience, and grow into a skilled SAP professional.</p>
+          <div class="contact-items">
+            <a href="mailto:yashwanthch2910@gmail.com" class="contact-item">
+              <div class="c-icon"><i class="fas fa-envelope"></i></div>
+              <div><span>Email</span><strong>yashwanthch2910@gmail.com</strong></div>
+            </a>
+            <a href="tel:8088995482" class="contact-item">
+              <div class="c-icon"><i class="fas fa-phone"></i></div>
+              <div><span>Phone</span><strong>+91 8088995482</strong></div>
+            </a>
+            <a href="https://www.linkedin.com/in/yashwanth-ch-ba29212a4" target="_blank" class="contact-item">
+              <div class="c-icon"><i class="fab fa-linkedin-in"></i></div>
+              <div><span>LinkedIn</span><strong>linkedin.com/in/yashwanth-ch-ba29212a4</strong></div>
+            </a>
+            <a href="https://github.com/yashwanthch2910-png" target="_blank" class="contact-item">
+              <div class="c-icon"><i class="fab fa-github"></i></div>
+              <div><span>GitHub</span><strong>github.com/yashwanthch2910-png</strong></div>
+            </a>
+            <div class="contact-item">
+              <div class="c-icon"><i class="fas fa-map-marker-alt"></i></div>
+              <div><span>Location</span><strong>Greater Bengaluru Area, India</strong></div>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fname">Your Name</label>
+              <input type="text" id="fname" name="name" placeholder="John Doe" required />
+            </div>
+            <div class="form-group">
+              <label for="femail">Your Email</label>
+              <input type="email" id="femail" name="email" placeholder="john@example.com" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="fsubject">Subject</label>
+            <input type="text" id="fsubject" name="subject" placeholder="SAP ABAP Opportunity / Collaboration" required />
+          </div>
+          <div class="form-group">
+            <label for="fmessage">Message</label>
+            <textarea id="fmessage" name="message" rows="5" placeholder="Tell me about the opportunity..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">
+            <i class="fas fa-paper-plane"></i> Send Message
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <a href="#home" class="nav-logo">YC<span>.</span></a>
+      <p>Designed &amp; coded with <i class="fas fa-heart" style="color:#e8385a"></i> by <strong>Yashwanth CH</strong> &copy; <span id="year"></span></p>
+      <a href="#home" class="back-top" title="Back to top"><i class="fas fa-arrow-up"></i></a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
