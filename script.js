@@ -46,11 +46,11 @@ updateActiveLink();
 
 // ===== TYPED TEXT =====
 const roles = [
-  'SAP ABAP Developer',
   'Computer Science Engineer',
+  'SAP ABAP Developer',
   'GenAI & Web Dev Intern',
   'Python Developer',
-  'SAP ABAP Fresher',
+  'SQL & Database Retrieval',
 ];
 let roleIndex = 0, charIndex = 0, isDeleting = false;
 const typedEl = document.getElementById('typedText');
