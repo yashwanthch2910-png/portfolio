@@ -300,13 +300,7 @@ em { font-style: italic; color: var(--accent); font-family: var(--font-serif); }
   font-size: 6rem; color: #d1d5db;
   border: 1px solid var(--border); box-shadow: var(--shadow-md);
 }
-.about-exp-badge {
-  position: absolute; bottom: -20px; right: -20px;
-  background: var(--accent); color: var(--white); border-radius: var(--radius-sm);
-  padding: 18px 22px; text-align: center; box-shadow: 0 8px 24px rgba(232,56,90,0.35);
-}
-.about-exp-badge strong { display: block; font-size: 2.2rem; font-weight: 800; line-height: 1; }
-.about-exp-badge span { font-size: 0.72rem; font-weight: 600; opacity: 0.9; text-transform: uppercase; letter-spacing: 1px; }
+.about-exp-badge { display: none; }
 
 .about-text { padding-right: 20px; }
 .about-text .sec-title { margin-bottom: 20px; }
