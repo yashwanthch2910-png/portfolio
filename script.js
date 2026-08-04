@@ -109,24 +109,68 @@ document.querySelectorAll(
   fadeObserver.observe(el);
 });
 
-// ===== CONTACT FORM =====
+// ===== CONTACT FORM + SUCCESS POPUP =====
 const form = document.getElementById('contactForm');
+const popupOverlay = document.getElementById('popupOverlay');
+const popupClose   = document.getElementById('popupClose');
+
+function showPopup() {
+  popupOverlay.classList.add('show');
+  document.body.style.overflow = 'hidden';
+}
+function hidePopup() {
+  popupOverlay.classList.remove('show');
+  document.body.style.overflow = '';
+}
+
 if (form) {
-  form.addEventListener('submit', function(e) {
+  form.addEventListener('submit', async function(e) {
     e.preventDefault();
     const btn = this.querySelector('button[type="submit"]');
     const original = btn.innerHTML;
-    btn.innerHTML = '<i class="fas fa-check"></i> Message Sent!';
-    btn.style.background = '#16a34a';
+    btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Sending...';
     btn.disabled = true;
-    setTimeout(() => {
-      btn.innerHTML = original;
-      btn.style.background = '';
-      btn.disabled = false;
-      this.reset();
-    }, 3200);
+
+    try {
+      const data = new FormData(form);
+      const response = await fetch(form.action, {
+        method: 'POST',
+        body: data,
+        headers: { 'Accept': 'application/json' }
+      });
+      if (response.ok) {
+        form.reset();
+        showPopup();
+      } else {
+        btn.innerHTML = '<i class="fas fa-exclamation-circle"></i> Failed. Try again.';
+        btn.style.background = '#ef4444';
+        setTimeout(() => {
+          btn.innerHTML = original;
+          btn.style.background = '';
+          btn.disabled = false;
+        }, 3000);
+        return;
+      }
+    } catch {
+      btn.innerHTML = '<i class="fas fa-exclamation-circle"></i> Network error.';
+      btn.style.background = '#ef4444';
+      setTimeout(() => {
+        btn.innerHTML = original;
+        btn.style.background = '';
+        btn.disabled = false;
+      }, 3000);
+      return;
+    }
+
+    btn.innerHTML = original;
+    btn.disabled = false;
   });
 }
+
+if (popupClose)   popupClose.addEventListener('click', hidePopup);
+if (popupOverlay) popupOverlay.addEventListener('click', function(e) {
+  if (e.target === popupOverlay) hidePopup();
+});
 
 // ===== FOOTER YEAR =====
 const yearEl = document.getElementById('year');

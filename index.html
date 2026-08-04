@@ -506,7 +506,9 @@
             </div>
           </div>
         </div>
-        <form class="contact-form" id="contactForm">
+        <form class="contact-form" id="contactForm" action="https://formspree.io/f/mgawwvny" method="POST">
+          <input type="hidden" name="_subject" value="New message from your portfolio!" />
+          <input type="hidden" name="_next" value="" />
           <div class="form-row">
             <div class="form-group">
               <label for="fname">Your Name</label>
@@ -541,6 +543,24 @@
       <a href="#home" class="back-top" title="Back to top"><i class="fas fa-arrow-up"></i></a>
     </div>
   </footer>
+
+  <!-- ===== SUCCESS POPUP ===== -->
+  <div class="popup-overlay" id="popupOverlay">
+    <div class="popup-card" id="popupCard">
+      <div class="popup-icon">
+        <i class="fas fa-check-circle"></i>
+      </div>
+      <h3>Message Sent!</h3>
+      <p>Hey there! 👋 Thank you for reaching out to <strong>Yashwanth CH</strong>. Your message has been received and I'll get back to you as soon as possible.</p>
+      <div class="popup-meta">
+        <span><i class="fas fa-clock"></i> Usually replies within 24 hours</span>
+        <span><i class="fas fa-envelope"></i> yashwanthch2910@gmail.com</span>
+      </div>
+      <button class="btn btn-primary popup-close" id="popupClose">
+        <i class="fas fa-thumbs-up"></i> Awesome, Got it!
+      </button>
+    </div>
+  </div>
 
   <script src="script.js"></script>
 </body>
